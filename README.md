@@ -1,0 +1,2 @@
+# rss_auto_download
+自动下载设定好的rss连接中的种子文件
